@@ -56,7 +56,6 @@ index.html
 ```
 
 4. Pronto! O site será exibido localmente.
-   Personalize os textos, imagens e estilos nas pastas `css/`, `images/` e `js/` conforme desejar.
 
 <h2 id="contribute">Contribuir</h2>
 
